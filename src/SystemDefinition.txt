@@ -1,0 +1,38 @@
+User stories:
+
+1. As a student, I want to log into the system, so I can view my courses and grades. --
+
+2. As a teacher, I want to assign grades to students enrolled in my courses. --
+
+3. As an admin, I want to create user accounts for students and teachers (and admins). --
+
+4. As a user, I want to view announcements posted by admins. --
+
+5. As a teacher, I want to create and update course information. --
+
+6. As an admin, I want to (un)enroll groups into specific courses. --
+
+7. As a teacher, I want to view the list of students enrolled in my course, for any of the courses I'm teaching. --
+
+8. As an admin, I want to (un)assign teachers to courses. --
+
+9. As a user, I want to change my username and password. --
+
+10. As an admin, I want to reset any user’s password. --
+
+11. As a student, I want to view the list of courses I’m enrolled in. --
+
+12. As a teacher, I want to view the list of courses I’m teaching. --
+
+13. As an admin, I want to be able to create announcements. --
+
+Objects:
+
+Student
+Teacher
+Admin
+Group
+Course
+Grade
+Enrollment (represented by GroupCourse)
+Announcement

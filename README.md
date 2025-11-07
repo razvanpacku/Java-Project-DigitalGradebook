@@ -27,6 +27,10 @@ The services provided by the application are:
     - Make a grade permanent (for example at the end of an academic year)
     - Create announcements
 
+## Images
+
+![main](docs/profile.png)
+
 ## Requirements
 - Java 21 (project language level is JDK 21)
 - Oracle Database (tested with Oracle 19c).
